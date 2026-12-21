@@ -33,7 +33,7 @@
 
 管理员使用 `/sbw_fl_af config` 打开设置面板，左键点击色块切换。绿色代表开启，红色代表关闭。高爆炮弹开关默认关闭，仅限制非直升机载具。**直升机始终可使用全部机载武器，火箭弹、导弹和高爆弹可能破坏地形。**
 
-`sbw_fl_af-server.toml` 中的 `natural_spawning.allowAirForce` 只控制自然生成，默认关闭。刷怪蛋仍可在非和平难度使用。空军与地面小队共享阵营上限。
+`sbw_fl_af-server.toml` 中的 `natural_spawning.allowAirForce` 只控制自然生成，默认关闭。刷怪蛋仍可在非和平难度使用。自然生成的直升机在地表上方 32 格悬停待命，发现目标后机动。每个阵营在玩家周围 128 格内默认可有 4 支陆军和 4 支空军小队，独立计数。陆军沿用 `teamASquadLimit`、`teamBSquadLimit`，武装与运输直升机合用各自阵营的 `teamAAirSquadLimit`、`teamBAirSquadLimit`。填 0 可单独关闭对应类别的自然生成。
 
 两个阵营分别使用 `team_a_attack_heli`、`team_b_attack_heli` 设置武装直升机，默认 MI-28 两人留机作战。运输直升机使用 `team_a_transport_heli`、`team_b_transport_heli`，默认 AH-6 小鸟四人，接敌后驾驶员留机，三名步兵直接跳伞。每组的 `vehicles`、`crew` 和 `biomes` 分别设置载具池、含驾驶员的总人数和自然生成群系。
 
